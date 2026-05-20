@@ -1,31 +1,47 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
+  background-color: #190039;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+  gap: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  width: 300px;
+  background-color: rgb(34, 13, 119);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
 }
 
-.heart {
-  color: #ff0000;
+.card img{
+  width: 250px;
+  border-radius: 15%;
 }
 
-.small {
-  font-size: 0.75rem;
+.card h1{
+  color: rgb(255, 172, 88);
+}
+
+.card h3{
+  color: rgb(255, 230, 117);
+}
+
+.card p{
+  color: rgb(255, 255, 255);
+}
+
+.card button{
+  background-color: rgb(153, 255, 110);
+  font-size: calc(10px + 2vmin);
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 100 px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
 }
